@@ -1,5 +1,4 @@
 import { OnlineCoaching } from "@/components/online-coaching";
-import { PricingComparison } from "@/components/pricing-comparison";
 import { FinalCTA } from "@/components/final-cta";
 import { PageHero } from "@/components/page-hero";
 import { JsonLd } from "@/components/json-ld";
@@ -9,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Online Coaching",
   description:
-    "Bronze, Silver, and Gold online coaching packages with bespoke training plans, nutrition guidance, and weekly accountability — wherever you are.",
+    "Individual, upfront, and couples online coaching with bespoke training plans, nutrition guidance, and weekly accountability — wherever you are.",
   path: "/online-coaching",
 });
 
@@ -34,9 +33,8 @@ export default function OnlineCoachingPage() {
       <OnlineCoaching
         eyebrow="Packages"
         title="Choose your plan"
-        description="Bronze, Silver, Gold, and Platinum — pick the level of support that fits your life."
+        description="Individual, upfront, and couples options — pick the level of support that fits your life."
       />
-      <PricingComparison />
       <FinalCTA />
     </>
   );

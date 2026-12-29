@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "1-to-1 Personal Training",
   description:
-    "Bespoke in-studio and outdoor personal training packages — single sessions, a Block of 8, and a Block of 12, on the Isle of Man.",
+    "Bespoke in-studio and outdoor personal training packages — single sessions and a Block of 4, on the Isle of Man.",
   path: "/personal-training",
 });
 
@@ -33,7 +33,7 @@ export default function PersonalTrainingPage() {
       <PersonalTraining
         eyebrow="Packages"
         title="Choose your package"
-        description="From a single trial session to full 12-week transformation coaching."
+        description="From a single trial session to a focused block of four — every package includes a movement and posture assessment, personalised exercise selection, and post-session feedback."
       />
       <FinalCTA />
     </>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Dumbbell, Smartphone, CalendarHeart, Sparkles, ArrowRight } from "lucide-react";
+import { Dumbbell, Smartphone, Sparkles, ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -8,22 +8,15 @@ const SERVICES = [
     icon: Dumbbell,
     label: "1-to-1 Personal Training",
     blurb: "Hands-on, in-studio or outdoor coaching, tailored session by session.",
-    meta: "From £50 / session",
+    meta: "From £40 / session",
     href: "/personal-training",
   },
   {
     icon: Smartphone,
     label: "Online Coaching",
     blurb: "Bespoke training and nutrition plans with weekly accountability, anywhere.",
-    meta: "From £25 / month",
+    meta: "From £150 / month",
     href: "/online-coaching",
-  },
-  {
-    icon: CalendarHeart,
-    label: "Special Offers",
-    blurb: "Limited-time offers and challenges to accelerate your progress.",
-    meta: "New offers added regularly",
-    href: "/special-offers",
   },
   {
     icon: Sparkles,
@@ -43,7 +36,7 @@ export function ServicesOverview() {
         description="Whether you want hands-on support or a plan you can follow from anywhere, there's a path built for you."
       />
 
-      <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-6xl mx-auto">
+      <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-6xl mx-auto">
         {SERVICES.map((service, i) => (
           <Reveal key={service.label} delay={i * 0.1}>
             <Link

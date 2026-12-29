@@ -1,6 +1,5 @@
 import { PersonalTraining } from "@/components/personal-training";
 import { OnlineCoaching } from "@/components/online-coaching";
-import { PricingComparison } from "@/components/pricing-comparison";
 import { FinalCTA } from "@/components/final-cta";
 import { PageHero } from "@/components/page-hero";
 import { JsonLd } from "@/components/json-ld";
@@ -45,7 +44,6 @@ export default function PricingPage() {
         eyebrow="Online Coaching"
         title="Remote coaching packages"
       />
-      <PricingComparison />
       <FinalCTA />
     </>
   );

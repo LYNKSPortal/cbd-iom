@@ -1,12 +1,10 @@
 import {
   FAQS,
-  FESTIVE_PACKAGE,
   ONLINE_COACHING_PACKAGES,
   PERSONAL_TRAINING_PACKAGES,
   SOCIAL_LINKS,
   TESTIMONIALS,
   type Package,
-  type SpecialOffer,
 } from "@/lib/site-data";
 
 export const SITE_URL = "https://www.coachedbydebs.com";
@@ -30,7 +28,7 @@ export function getOrganizationSchema() {
     image: `${SITE_URL}/favicons/facebook-meta-og-image.jpg`,
     description:
       "Premium 1-to-1 personal training and online coaching for anyone who wants to get fitter, healthier, and more confident, based on the Isle of Man and serving clients worldwide online.",
-    priceRange: "£25-£480",
+    priceRange: "£40-£375",
     areaServed: [
       { "@type": "Place", name: "Isle of Man" },
       { "@type": "Place", name: "Worldwide (Online Coaching)" },
@@ -107,7 +105,7 @@ export function getPersonalTrainingServiceSchema() {
     areaServed: { "@type": "Place", name: "Isle of Man" },
     audience: { "@type": "Audience", audienceType: "Everyone" },
     description:
-      "Bespoke in-studio and outdoor personal training packages, including single sessions, a Block of 8, and a Block of 12.",
+      "Bespoke in-studio and outdoor personal training packages, including single sessions and a Block of 4.",
     hasOfferCatalog: packagesToOfferCatalog(
       "1-to-1 Personal Training Packages",
       PERSONAL_TRAINING_PACKAGES
@@ -125,7 +123,7 @@ export function getOnlineCoachingServiceSchema() {
     areaServed: { "@type": "Place", name: "Worldwide" },
     audience: { "@type": "Audience", audienceType: "Everyone" },
     description:
-      "Bronze, Silver, and Gold online coaching packages with bespoke training plans, nutrition guidance, and weekly accountability, delivered remotely.",
+      "Individual, upfront, and couples online coaching with bespoke training plans, nutrition guidance, and weekly accountability, delivered remotely.",
     hasOfferCatalog: packagesToOfferCatalog(
       "Online Coaching Packages",
       ONLINE_COACHING_PACKAGES
@@ -148,19 +146,6 @@ export function getFAQPageSchema() {
   };
 }
 
-export function getSpecialOfferSchema(offer: SpecialOffer = FESTIVE_PACKAGE) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Offer",
-    name: offer.title,
-    description: offer.description,
-    price: offer.price.replace(/[^0-9.]/g, "") || undefined,
-    priceCurrency: "GBP",
-    availabilityStarts: offer.startDate,
-    url: `${SITE_URL}/special-offers`,
-    seller: { "@id": ORGANIZATION_ID },
-  };
-}
 
 export function getReviewsSchema() {
   return {
