@@ -90,7 +90,7 @@ export default function RootLayout({
       lang="en"
       className={`${playfair.variable} ${inter.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
+      <body className="min-h-full flex flex-col bg-background text-foreground overflow-x-clip">
         <JsonLd data={[getOrganizationSchema(), getWebSiteSchema()]} />
         <NavBar />
         <main className="flex-1 bg-black flex flex-col">

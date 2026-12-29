@@ -10,7 +10,7 @@ export function BookingForm() {
   return (
     <section className="section-padding py-24 md:py-32 bg-black">
       <div className="grid lg:grid-cols-5 gap-10 lg:gap-16 max-w-5xl mx-auto">
-        <Reveal className="lg:col-span-3">
+        <Reveal className="lg:col-span-3 min-w-0">
           <div className="flex flex-col justify-center h-full gap-6 bg-charcoal/50 border border-white/10 rounded-sm p-8 md:p-10">
             <h3 className="font-display text-2xl md:text-3xl text-ivory">
               Ready to get started?
@@ -45,14 +45,14 @@ export function BookingForm() {
             <Button
               render={<a href={BOOKING_URL} target="_blank" rel="noreferrer" />}
               nativeButton={false}
-              className="mt-2 w-fit rounded-none bg-gold text-black hover:bg-gold-light uppercase text-xs tracking-[0.15em] h-12 px-8"
+              className="mt-2 w-full sm:w-fit whitespace-normal rounded-none bg-gold text-black hover:bg-gold-light uppercase text-xs tracking-[0.15em] h-12 px-8"
             >
               Book Your Free Consultation <ArrowRight className="size-4" />
             </Button>
           </div>
         </Reveal>
 
-        <Reveal delay={0.15} className="lg:col-span-2">
+        <Reveal delay={0.15} className="lg:col-span-2 min-w-0">
           <div className="flex flex-col gap-6 h-full justify-center bg-gradient-to-b from-charcoal-light to-charcoal border border-gold/20 rounded-sm p-8 md:p-10">
             <h3 className="font-display text-2xl text-ivory">
               Prefer to reach out directly?
